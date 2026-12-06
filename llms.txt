@@ -1,0 +1,14 @@
+# statement-camt
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [statement-camt](https://docs.rs/statement-camt): v?, 
+
+## Docs
+
+- [statement-camt site](https://statement-camt.wyattau.com/)
+- [Source](https://github.com/WyattAu/statement-camt)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
