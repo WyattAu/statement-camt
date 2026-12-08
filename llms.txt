@@ -1,10 +1,10 @@
 # statement-camt
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> ISO 20022 CAMT.053 bank statement adapter producing recon-kit Statements: both balances verified, booked-only entries. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [statement-camt](https://docs.rs/statement-camt): v?, 
+- [statement-camt](https://docs.rs/statement-camt): v0.1.3, ISO 20022 CAMT.053 bank statement adapter producing recon-kit Statements: both balances verified, booked-only entries
 
 ## Docs
 
