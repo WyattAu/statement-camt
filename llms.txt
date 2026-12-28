@@ -1,0 +1,10 @@
+# statement-camt
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [AGENTS.md](AGENTS.md)
+- [CHANGELOG.md](CHANGELOG.md)
+- [Cargo.toml](Cargo.toml)
+- [src](src/)
+- [supply-chain](supply-chain/)
+- [tests](tests/)

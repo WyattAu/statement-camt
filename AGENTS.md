@@ -27,3 +27,14 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Hard rules and known traps | `AGENTS.md` |
+| Crate manifest | `Cargo.toml` |
+| Implementation | `src/` |
+| Test coverage | `tests/` |
+| Supply chain evidence | `supply-chain/` |
+| Release history | `CHANGELOG.md` |
